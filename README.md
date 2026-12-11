@@ -4,6 +4,8 @@
 
 ## آخر نسخة
 
-نزّل أحدث نسخة من صفحة الإصدارات: [Releases](../../releases/latest)
+نزّل أحدث نسخة من صفحة الإصدارات:
+https://github.com/mustafamohamed442004-stack/mizan-apk/releases/latest
 
-- نسخة ١.٤ (APK): [mizan-app-v1.4.apk](../../releases/download/mizan-v1.4/mizan-app-v1.4.apk)
+- نسخة ١.٤ (APK):
+https://github.com/mustafamohamed442004-stack/mizan-apk/releases/download/mizan-v1.4/mizan-app-v1.4.apk
